@@ -1,0 +1,6 @@
+
+
+SELECT * FROM products WHERE price BETWEEN  75 AND 100 ;
+
+
+SELECT * FROM products WHERE price NOT BETWEEN 0 AND 50  LIMIT 20 ; 
